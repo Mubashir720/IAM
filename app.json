@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "I Am · Daily Affirmations",
+    "slug": "iam-daily-affirmations",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "iam",
+  "userInterfaceStyle": "light",
+  "newArchEnabled": false,
+    "splash": {
+      "backgroundColor": "#F5EFE6"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.iam.dailyaffirmations"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F5EFE6"
+      },
+      "package": "com.iam.dailyaffirmations"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "color": "#7C6354",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
