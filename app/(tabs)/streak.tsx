@@ -154,8 +154,7 @@ export default function StreakTab() {
               {/* Shimmer top */}
               <LinearGradient
                 colors={['rgba(212,160,85,0.14)', 'transparent']}
-                style={StyleSheet.absoluteFillObject}
-                borderRadius={RADIUS.xl}
+                style={[StyleSheet.absoluteFillObject, { borderRadius: RADIUS.xl }]}
               />
               <Text style={S.heroGlyph}>🔥</Text>
               <Text style={S.heroNumber}>{streak}</Text>

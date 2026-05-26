@@ -6,7 +6,7 @@
     "orientation": "portrait",
     "scheme": "iam",
   "userInterfaceStyle": "light",
-  "newArchEnabled": false,
+  "newArchEnabled": true,
     "splash": {
       "backgroundColor": "#F5EFE6"
     },

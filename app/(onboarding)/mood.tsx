@@ -117,8 +117,7 @@ export default function MoodScreen() {
                   {on && (
                     <LinearGradient
                       colors={[m.accent + '22', m.accent + '08', 'transparent']}
-                      style={StyleSheet.absoluteFillObject}
-                      borderRadius={RADIUS.lg}
+                      style={[StyleSheet.absoluteFillObject, { borderRadius: RADIUS.lg }]}
                       start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
                     />
                   )}

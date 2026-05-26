@@ -109,8 +109,7 @@ export default function FocusScreen() {
                   {on && (
                     <LinearGradient
                       colors={[accent + '22', accent + '08', 'transparent']}
-                      style={StyleSheet.absoluteFillObject}
-                      borderRadius={RADIUS.lg}
+                      style={[StyleSheet.absoluteFillObject, { borderRadius: RADIUS.lg }]}
                       start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }}
                     />
                   )}

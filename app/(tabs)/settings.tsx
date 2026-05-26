@@ -153,8 +153,7 @@ export default function SettingsTab() {
             >
               <LinearGradient
                 colors={[moodColor + '14', 'transparent']}
-                style={StyleSheet.absoluteFillObject}
-                borderRadius={RADIUS.lg}
+                style={[StyleSheet.absoluteFillObject, { borderRadius: RADIUS.lg }]}
               />
               <View style={S.moodHeroLeft}>
                 <Text style={S.moodHeroEyebrow}>CURRENT MOOD</Text>
@@ -271,13 +270,13 @@ export default function SettingsTab() {
               </View>
 
               <Text style={S.aboutDesc}>
-                Every affirmation is crafted uniquely by Claude AI, tuned to your exact mood and life focus. A deeply personal practice, every single day.
+                Every affirmation is crafted uniquely, tuned to your exact mood and life focus. A deeply personal practice, every single day.
               </Text>
 
               <View style={S.aboutMeta}>
                 <Text style={S.aboutMetaTxt}>Version 2.0.0</Text>
                 <View style={S.aboutMetaDot} />
-                <Text style={S.aboutMetaTxt}>Powered by Claude ✦</Text>
+                <Text style={S.aboutMetaTxt}>Powered by Mubashir's Team ✦</Text>
               </View>
             </View>
           </View>
